@@ -1,46 +1,30 @@
-# Linux Practice
+# Linux 실습
 
-Ubuntu 환경에서 진행한 Linux 및 C 프로그래밍 실습 내용을 정리하는 저장소입니다.
+Ubuntu 환경에서 Linux 기본 명령어부터 C 빌드, 디버깅, 네트워크 및 시스템 프로그래밍까지 직접 코드를 작성하며 학습한 내용을 정리한 실습 기록입니다.
 
-## Purpose
+## 학습 내용
 
-- Linux 명령어 복습
-- C 프로그래밍 및 빌드 과정 연습
-- 네트워크 및 파일 공유 실습 정리
-- 학원과 개인 Ubuntu 환경에서 동일한 실습 내용 관리
+- **Linux 기초** — 기본 명령어, 파일·디렉터리 관리
+- **Vim·터미널** — Vim 편집 및 터미널 기반 개발 환경 활용
+- **GCC와 Make** — C 소스 컴파일 및 Makefile 기반 빌드
+- **정적·동적 라이브러리** — 정적·동적 라이브러리 생성 및 링크
+- **GDB 디버깅** — 프로그램 실행 추적 및 오류 분석
+- **파일·네트워크 공유** — Samba, NFS 실습
+- **원격 접속** — SSH를 이용한 Linux 원격 접속
+- **TCP/IP 소켓 프로그래밍** — 클라이언트·서버 통신 및 파일 전송
+- **스레드** — 스레드 생성, 뮤텍스·세마포어, 다중 접속 채팅
 
-## Environment
+## 폴더 구성
 
-- Ubuntu 24.04 LTS
-- Oracle VirtualBox
-- GCC
-- GNU Make
-- Git
+| 폴더 | 내용 |
+|---|---|
+| [gcc.d](./gcc.d/) | GCC 컴파일 단계 및 파일 복사 실습 |
+| [make.d](./make.d/) | Makefile 작성 실습 |
+| [lib.d](./lib.d/) | 정적·동적 라이브러리 실습 |
+| [gdb.d](./gdb.d/) | GDB 디버깅 실습 |
+| [tcpip](./tcpip/) | 소켓 통신, 파일 전송, 스레드 실습 |
+| [iot_socket](./iot_socket/) | 수업 예제 IoT 소켓 서버·클라이언트 |
 
-## Practice Topics
+## 사용 환경
 
-- Linux basic commands
-- File and directory management
-- vi / vim
-- GCC compile
-- Makefile
-- Static Library
-- Shared Library
-- Samba
-- NFS
-- SSH
-- Socket Programming
-
-## Directory Structure
-
-```text
-linux-practice/
-├── basic/
-├── gcc/
-├── make/
-├── static_lib/
-├── dynamic_lib/
-├── samba/
-├── nfs/
-├── network/
-└── README.md
+C, Ubuntu 24.04 LTS, Oracle VirtualBox, GCC, GNU Make, Git
